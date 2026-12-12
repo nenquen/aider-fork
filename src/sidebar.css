@@ -389,6 +389,9 @@
 [class*="userAvatar"] {
     border-radius: 0px !important;
 }
+[class*="avatarBorder"] {
+    border-radius: 0px !important;
+}
 .mask_XpIUHy {
     overflow: visible;
     contain: none;
