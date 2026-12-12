@@ -418,6 +418,18 @@
     background: linear-gradient(to bottom, var(--brand-400), var(--brand-500));
 }
 
+/* new messages bar: square skeuo panel instead of flat glowing brand bar */
+.newMessagesBar_j9Vvzj {
+    border: 1px solid var(--_aider-border-dark);
+    box-shadow: var(--_aider-shadow-inset);
+    border-radius: 0px !important;
+}
+
+.newMessagesPill_j9Vvzj,
+.newMessagesClear_j9Vvzj {
+    border-radius: 0px !important;
+}
+
 /*context menus -----------------------*/
 
 .popover_DpHsW6,
