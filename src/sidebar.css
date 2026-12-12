@@ -568,8 +568,6 @@ svg:not(.avatarDecoration_XpIUHy) .avatarStack_XpIUHy,
 
 .dm_zln_tS {
     margin: 0px !important;
-    border-top: var(--_aider-border-row);
-    box-shadow: var(--_aider-shadow-row);
     border-radius: 0px;
 
     .unreadPill_zln_tS {
@@ -579,8 +577,6 @@ svg:not(.avatarDecoration_XpIUHy) .avatarStack_XpIUHy,
 
 .containerDefault_Wx6SnQ {
     margin: 0px !important;
-    border-bottom: var(--_aider-border-row);
-    box-shadow: var(--_aider-shadow-row);
     border-radius: 0px;
 
     &:hover {
