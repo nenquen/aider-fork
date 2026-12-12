@@ -1640,6 +1640,31 @@ div[role="dialog"]>.recentMentionsPopout__95796 {
         }
     }
 
+    .messageContent_2i8Bfm:has(pre) {
+        &::before {
+            display: none;
+        }
+
+        pre {
+            background: var(--_aider-gradient-input) !important;
+            border: 1px solid var(--_aider-border-dark);
+            box-shadow: var(--_aider-shadow-input);
+            border-radius: 0px !important;
+            padding: 8px 10px;
+            max-width: 100%;
+            overflow-x: auto;
+            white-space: pre;
+            overflow-wrap: normal;
+            text-shadow: none;
+
+            code {
+                background: transparent !important;
+                color: var(--text-default);
+                white-space: inherit;
+            }
+        }
+    }
+
     .iconContainer_bLMKT5 {
         position: absolute !important;
     }
