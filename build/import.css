@@ -486,12 +486,29 @@
 
 /* Components --------------------------------------- */
 
-.searchBar_i16Ad0,
 .wrapper_UcGqzv,
 .input_a1DYes {
     background: var(--_aider-gradient-input) !important;
     border: 1px solid color-mix(in oklab, var(--_aider-border-dark), transparent 90%);
     box-shadow: var(--_aider-shadow-input);
+}
+
+.searchBar_i16Ad0 {
+    background: var(--_aider-gradient-input) !important;
+    border: 1px solid var(--_aider-border-dark);
+    box-shadow: var(--_aider-shadow-input);
+    border-radius: 0px !important;
+}
+
+.toolbar_ybUK7Z .iconWrapper_ybUK7Z {
+    background: var(--_aider-gradient-subtitle);
+    border: 1px solid var(--_aider-border-dark);
+    box-shadow: var(--_aider-shadow-inset);
+    border-radius: 0px !important;
+
+    &.selected_ybUK7Z {
+        background: var(--_aider-background-selected);
+    }
 }
 
 /* Buttons */
