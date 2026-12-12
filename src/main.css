@@ -499,6 +499,10 @@
     border-radius: 0px !important;
 }
 
+.toolbar_ybUK7Z {
+    padding-right: var(--space-md);
+}
+
 .toolbar_ybUK7Z .iconWrapper_ybUK7Z {
     background: var(--_aider-gradient-subtitle);
     border: 1px solid var(--_aider-border-dark);
