@@ -1,8 +1,8 @@
 .sidebar_pog62O .sidebarList_pog62O.sidebarList_pog62O {
     background: linear-gradient(to bottom,
             color-mix(in oklab, var(--background-base-lower), white 14%),
-            color-mix(in oklab, var(--background-base-lower), white 8%) 120px,
-            color-mix(in oklab, var(--background-base-lower), white 5%)) !important;
+            color-mix(in oklab, var(--background-base-lower), white 8%) 140px,
+            color-mix(in oklab, var(--background-base-lower), white 6%)) !important;
     border-radius: var(--radius-lg) var(--radius-sm) var(--radius-sm) var(--radius-sm);
     border: 1px solid var(--_aider-border-dark, rgba(0, 0, 0, 0.5));
     box-shadow: var(--_aider-shadow-inset);
