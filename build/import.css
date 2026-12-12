@@ -531,9 +531,9 @@
 .container_zrUwGA .container_ybUK7Z.themed_ybUK7Z,
 .chat_z_gUBg .container_ybUK7Z.themed_ybUK7Z {
     background: linear-gradient(to bottom,
-            color-mix(in oklab, var(--background-base-lower), white 10%),
-            color-mix(in oklab, var(--background-base-lower), white 4%) 120px,
-            color-mix(in oklab, var(--background-base-lower), white 2%)) !important;
+            color-mix(in oklab, var(--background-base-lower), white 14%),
+            color-mix(in oklab, var(--background-base-lower), white 8%) 120px,
+            color-mix(in oklab, var(--background-base-lower), white 5%)) !important;
 }
 
 /* Buttons */
@@ -2365,9 +2365,9 @@ div>.container_IEutSJ {
 /* //////// sidebar.css //////// */
 .sidebar_pog62O .sidebarList_pog62O.sidebarList_pog62O {
     background: linear-gradient(to bottom,
-            color-mix(in oklab, var(--background-base-lower), white 10%),
-            color-mix(in oklab, var(--background-base-lower), white 4%) 120px,
-            color-mix(in oklab, var(--background-base-lower), white 2%)) !important;
+            color-mix(in oklab, var(--background-base-lower), white 14%),
+            color-mix(in oklab, var(--background-base-lower), white 8%) 120px,
+            color-mix(in oklab, var(--background-base-lower), white 5%)) !important;
     border-radius: var(--radius-lg) var(--radius-sm) var(--radius-sm) var(--radius-sm);
     border: 1px solid var(--_aider-border-dark, rgba(0, 0, 0, 0.5));
     box-shadow: var(--_aider-shadow-inset);
