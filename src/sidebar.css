@@ -379,6 +379,10 @@
     contain: strict;
     border-radius: 0px;
 }
+[class*="voiceAvatar"],
+[class*="pttIndicator"] {
+    border-radius: 0px !important;
+}
 .mask_XpIUHy {
     overflow: visible;
     contain: none;

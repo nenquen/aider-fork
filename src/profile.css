@@ -405,6 +405,21 @@ X ~~fix modal profile buttons on extended sidebars~~
     }
 }
 
+/* Profile modal v2 panels (Board tab) --------------------- */
+.outer_P1YEjQ.user-profile-modal-v2 {
+    .inner_P1YEjQ {
+        border-radius: 0px !important;
+    }
+
+    [class*="container_FNEkcu"] {
+        background: var(--_aider-gradient-subtitle);
+        border: 1px solid var(--_aider-border-dark);
+        box-shadow: var(--_aider-shadow-inset);
+        border-radius: 0px !important;
+        overflow: hidden;
+    }
+}
+
 &.custom-theme-background {
     .container_y4ZEM5 {
         background: linear-gradient(hsl(from var(--profile-gradient-button-color) h (s - 15%) (l - 20%) / 1), hsl(from var(--profile-gradient-button-color) h (s - 30%) (l - 15%) / 1));
