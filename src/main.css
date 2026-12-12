@@ -991,28 +991,11 @@ div[role="dialog"]>.recentMentionsPopout__95796 {
 /* Active Now (friends page) --------------------- */
 [class*="nowPlayingColumn"] {
 
-    /* dis kart */
-    [class*="activityContainer_"] {
-        background: var(--_aider-gradient-subtitle);
-        border: 1px solid var(--_aider-border-dark);
+    [class*="itemCard"] {
+        background: var(--_aider-gradient-subtitle) !important;
+        border: 1px solid var(--_aider-border-dark) !important;
         box-shadow: var(--_aider-shadow-inset);
-        overflow: hidden;
-    }
-
-    /* kart olabilecek her katman kare koseli olsun */
-    [class*="nowPlayingScroller"] > *:has([class*="activityItem_"]),
-    [class*="activityContainer_"],
-    [class*="activitySection_"] {
         border-radius: 0px !important;
-    }
-
-    [class*="activityItem_"] {
-        background: transparent;
-        border: none;
-        box-shadow: none;
-    }
-
-    [class*="activityName_"] {
-        color: var(--text-strong);
+        overflow: hidden;
     }
 }
