@@ -484,6 +484,15 @@
     padding-left: 0px !important;
 }
 
+/* DM header: no avatar, space before nickname */
+.title_z_gUBg .children_ybUK7Z > .avatar_z_gUBg {
+    display: none !important;
+}
+
+.title_z_gUBg .titleWrapper_ybUK7Z {
+    padding-left: var(--space-md) !important;
+}
+
 /* Components --------------------------------------- */
 
 .wrapper_UcGqzv,
