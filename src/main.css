@@ -991,7 +991,8 @@ div[role="dialog"]>.recentMentionsPopout__95796 {
 /* Active Now (friends page) --------------------- */
 [class*="nowPlayingColumn"] {
 
-    [class*="activityItem_"] {
+    /* dis kart: scroller'in activityItem iceren dogrudan cocugu */
+    [class*="nowPlayingScroller"] > *:has([class*="activityItem_"]) {
         background: var(--_aider-gradient-subtitle);
         border: 1px solid var(--_aider-border-dark);
         box-shadow: var(--_aider-shadow-inset);
@@ -999,19 +1000,10 @@ div[role="dialog"]>.recentMentionsPopout__95796 {
         overflow: hidden;
     }
 
-    [class*="activitySection_"] {
-        background: var(--_aider-gradient-subtitle);
-        border: 1px solid var(--_aider-border-dark);
-        box-shadow: var(--_aider-shadow-inset);
-        border-radius: var(--radius-lg);
-        overflow: hidden;
-
-        [class*="activityItem_"] {
-            background: transparent;
-            border: none;
-            box-shadow: none;
-            border-radius: 0;
-        }
+    [class*="activityItem_"] {
+        background: transparent;
+        border: none;
+        box-shadow: none;
     }
 
     [class*="activityName_"] {
