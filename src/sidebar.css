@@ -383,6 +383,9 @@
 [class*="pttIndicator"] {
     border-radius: 0px !important;
 }
+[class*="focusRing"] {
+    border-radius: 0px !important;
+}
 .mask_XpIUHy {
     overflow: visible;
     contain: none;
