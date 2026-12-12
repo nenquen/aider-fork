@@ -523,6 +523,13 @@
     }
 }
 
+.container_ybUK7Z.themed_ybUK7Z {
+    background: linear-gradient(to bottom,
+            color-mix(in oklab, var(--background-base-lower), white 10%),
+            color-mix(in oklab, var(--background-base-lower), white 4%) 120px,
+            color-mix(in oklab, var(--background-base-lower), white 2%)) !important;
+}
+
 /* Buttons */
 .button_F7qvhY,
 .item_zrUwGA,
