@@ -1658,9 +1658,10 @@ div[role="dialog"]>.recentMentionsPopout__95796 {
             border-radius: 0px !important;
             padding: 8px 10px;
             max-width: 100%;
-            overflow-x: auto;
-            white-space: pre;
-            overflow-wrap: normal;
+            max-height: none;
+            overflow-x: visible;
+            white-space: pre-wrap;
+            overflow-wrap: break-word;
             text-shadow: none;
 
             code {
@@ -1669,6 +1670,14 @@ div[role="dialog"]>.recentMentionsPopout__95796 {
                 white-space: inherit;
             }
         }
+    }
+
+    .messageContent_2i8Bfm:has(.edited_2i8Bfm) {
+        padding-bottom: 6px !important;
+    }
+
+    .messageContent_2i8Bfm .edited_2i8Bfm {
+        color: inherit;
     }
 
     .iconContainer_bLMKT5 {
