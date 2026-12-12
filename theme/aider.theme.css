@@ -2,7 +2,7 @@
  * @name aider
  * @version 1.0
  */
-@import url(https://cdn.jsdelivr.net/gh/nenquen/aider-fork@a291b34a59441818ad51c9068dc8d65cd2b1e6ad/build/import.css);
+@import url(https://cdn.jsdelivr.net/gh/nenquen/aider-fork@9909fd8d9566e23dba862681a2bd41db7dcdbce0/build/import.css);
 
 :root {
     --aider-chat-avatars: compact;
