@@ -607,7 +607,13 @@
     }
 
     .messageContent_2i8Bfm:has(pre) {
-        &::before {
+        background: transparent !important;
+        box-shadow: none !important;
+        padding: 0px !important;
+        color: inherit !important;
+
+        &::before,
+        &::after {
             display: none;
         }
 
