@@ -989,6 +989,37 @@ div[role="dialog"]>.recentMentionsPopout__95796 {
     padding: 8px 16px 0px;
 }
 
+/* Active Now (friends page) --------------------- */
+[class*="nowPlayingColumn"] {
+
+    [class*="activityItem_"] {
+        background: var(--_aider-gradient-subtitle);
+        border: 1px solid var(--_aider-border-dark);
+        box-shadow: var(--_aider-shadow-inset);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+    }
+
+    [class*="activitySection_"] {
+        background: var(--_aider-gradient-subtitle);
+        border: 1px solid var(--_aider-border-dark);
+        box-shadow: var(--_aider-shadow-inset);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+
+        [class*="activityItem_"] {
+            background: transparent;
+            border: none;
+            box-shadow: none;
+            border-radius: 0;
+        }
+    }
+
+    [class*="activityName_"] {
+        color: var(--text-strong);
+    }
+}
+
 /* //////// chat.css //////// */
 .avatar_2i8Bfm,
 .avatar_YUoOxm {
