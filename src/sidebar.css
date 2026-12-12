@@ -1,4 +1,4 @@
-.sidebar_pog62O .sidebarList_pog62O.sidebarList_pog62O {
+#app-mount .sidebarList_pog62O {
     background: linear-gradient(to bottom,
             color-mix(in oklab, var(--background-base-lower), white 14%),
             color-mix(in oklab, var(--background-base-lower), white 8%) 140px,
