@@ -377,7 +377,7 @@
 .wrapper_XpIUHy {
     overflow: hidden;
     contain: strict;
-    border-radius: 0px;
+    border-radius: 0px !important;
 }
 [class*="voiceAvatar"],
 [class*="pttIndicator"] {
