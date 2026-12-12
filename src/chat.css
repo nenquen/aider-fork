@@ -388,13 +388,31 @@
 
 /* tags -------------------------------*/
 .botTag_feVUtO {
-    border-radius: 20px !important;
+    border-radius: 0px !important;
     padding: 1px 5px 0px !important;
     margin-left: 6px;
+    border: 1px solid var(--_aider-border-dark) !important;
+    box-shadow: var(--_aider-shadow-inset);
 
     .botTagVerified_feVUtO {
         margin-top: -1px;
     }
+}
+
+.botTagRegular_feVUtO,
+.botTagOP_feVUtO {
+    background: linear-gradient(to bottom, color-mix(in oklab, var(--brand-500), white 22%), var(--brand-500) 55%, color-mix(in oklab, var(--brand-500), black 18%)) !important;
+    color: var(--white);
+}
+
+.botTagInvert_feVUtO {
+    background: linear-gradient(to bottom, var(--white), color-mix(in oklab, var(--white), black 10%)) !important;
+    color: var(--brand-500);
+}
+
+.botTagAI_feVUtO {
+    background: linear-gradient(to bottom, color-mix(in oklab, var(--text-feedback-positive), white 20%), color-mix(in oklab, var(--text-feedback-positive), black 15%)) !important;
+    color: var(--white);
 }
 
 .chipletContainerInner_k8jyN7 {
@@ -408,7 +426,6 @@
     margin-top: -10px;
 }
 
-.botTag_feVUtO,
 .newMessagesBar_j9Vvzj {
     border: 1px solid var(--brand-700);
     box-shadow:
