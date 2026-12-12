@@ -423,6 +423,7 @@
     border: 1px solid var(--_aider-border-dark);
     box-shadow: var(--_aider-shadow-inset);
     border-radius: 0px !important;
+    inset-inline: 0px !important;
 }
 
 .newMessagesPill_j9Vvzj,
