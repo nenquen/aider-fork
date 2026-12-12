@@ -11,7 +11,7 @@
     position: absolute;
     width: 100%;
     height: 50%;
-    background: url(https://blade04208.github.io/site/src/jump.png);
+    background: url(https://nenquen.github.io/aider-fork/assets/jump.png);
     background-size: cover;
     background-position: center;
     mask-image: radial-gradient(circle at 0% 0%, black, transparent 80%);
@@ -425,7 +425,7 @@
         .usernameRow__63ed3 div.defaultColor_MMUIw6 {
             &::before {
                 content: "";
-                background: url(https://blade04208.github.io/aider/assets/status/online.png);
+                background: url(https://nenquen.github.io/aider-fork/assets/status/online.png);
             }
         }
     }
@@ -438,7 +438,7 @@
         .info_PTA1Mz {
             &::before {
                 content: "";
-                background: url(https://blade04208.github.io/aider/assets/status/dnd.png);
+                background: url(https://nenquen.github.io/aider-fork/assets/status/dnd.png);
             }
         }
     }
@@ -452,7 +452,7 @@
             &::before {
                 /*offline*/
                 content: "";
-                background: url(https://blade04208.github.io/aider/assets/status/offline.png);
+                background: url(https://nenquen.github.io/aider-fork/assets/status/offline.png);
             }
         }
     }
@@ -465,7 +465,7 @@
         .info_PTA1Mz {
             &::before {
                 content: "";
-                background: url(https://blade04208.github.io/aider/assets/status/idle.png);
+                background: url(https://nenquen.github.io/aider-fork/assets/status/idle.png);
             }
         }
     }
