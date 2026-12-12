@@ -238,7 +238,7 @@
             var(--background-base-lower), var(--_aider-surface-highlight));
     --_aider-gradient-subtitle: linear-gradient(to bottom,
             var(--_aider-surface-highlight),
-            var(--background-base-lower) calc(var(--custom-channel-header-height) / 2)) !important;
+            var(--background-base-lower) 24px) !important;
     --_aider-gradient-input: linear-gradient(to top,
             var(--background-base-lower),
             color-mix(in oklab, var(--background-base-lower), black 5%));
@@ -247,7 +247,7 @@
             color-mix(in oklab, var(--background-base-lower), white 2.5%) 40px);
     --_aider-gradient-danger: linear-gradient(to bottom,
             color-mix(in oklab, var(--background-base-lower), var(--red-400) 35%),
-            color-mix(in oklab, var(--background-base-lower), var(--red-600) 35%) calc(var(--custom-channel-header-height) / 2));
+            color-mix(in oklab, var(--background-base-lower), var(--red-600) 35%) 24px);
     --_aider-shadow-inset: 0px 0px 1px 1px inset var(--border-subtle);
     --_aider-shadow-input: 0px 0px 1px 1px inset var(--border-faint),
             0px 2.5px 7.5px 0px inset var(--_aider-border-dark);
@@ -549,7 +549,7 @@
                 color-mix(in oklab,
                     var(--_aider-button-color),
                     white 25%),
-                var(--_aider-button-color) calc(var(--custom-channel-header-height) / 2)) !important;
+                var(--_aider-button-color) 24px) !important;
         border: 1px solid color-mix(in oklab,
                 color-mix(in oklab,
                     var(--_aider-button-color),
@@ -611,7 +611,7 @@
                     color-mix(in oklab,
                         var(--control-secondary-background-default),
                         black 5%),
-                    var(--control-secondary-background-default) calc(var(--custom-channel-header-height) / 2)) !important;
+                    var(--control-secondary-background-default) 24px) !important;
             border: 1px solid color-mix(in oklab,
                     color-mix(in oklab,
                         var(--control-secondary-background-default),
@@ -730,7 +730,7 @@
             border-right: none !important;
             background: linear-gradient(to bottom,
                     color-mix(in oklab, var(--background-base-lower), white 5%),
-                    var(--background-base-lower) calc(var(--custom-channel-header-height) / 2));
+                    var(--background-base-lower) 24px);
             order: -1;
             height: 48px;
             padding: 1px 5px;
@@ -820,7 +820,7 @@
     .container_Xweo-z {
         background: linear-gradient(to bottom,
                 color-mix(in oklab, var(--background-base-lower), white 5%),
-                var(--background-base-lower) calc(var(--custom-channel-header-height) / 2 + 120px)) !important;
+                var(--background-base-lower) 144px) !important;
         border-radius: var(--radius-md);
         border: 1px solid var(--_aider-border-dark, rgba(0, 0, 0, 0.5));
         box-shadow: var(--_aider-shadow-inset);
@@ -971,7 +971,7 @@ div[role="dialog"]>.recentMentionsPopout__95796 {
 .quickswitcher_a1DYes {
     background: linear-gradient(to bottom,
             color-mix(in oklab, var(--background-base-lower), black 20%),
-            color-mix(in oklab, var(--background-base-lower), black 40%) calc(var(--custom-channel-header-height) / 2));
+            color-mix(in oklab, var(--background-base-lower), black 40%) 24px);
     border: 1px solid var(--_aider-border-dark);
     box-shadow: inset 0px 0px 0px 1px var(--border-subtle);
 }
@@ -2656,7 +2656,7 @@ div>.container_IEutSJ {
                 border-radius: var(--radius-xs);
                 background: linear-gradient(to bottom,
                         color-mix(in oklab, var(--background-base-lower), white 5%),
-                        var(--background-base-lower) calc(var(--custom-channel-header-height) / 2)) !important;
+                        var(--background-base-lower) 24px) !important;
                 border: 1px solid color-mix(in srgb,
                         var(--background-base-lowest),
                         transparent);
@@ -2703,7 +2703,7 @@ div>.container_IEutSJ {
                             color-mix(in oklab,
                                 var(--background-base-lower),
                                 black 3.5%),
-                            var(--background-base-lower) calc(var(--custom-channel-header-height) / 2)) !important;
+                            var(--background-base-lower) 24px) !important;
                     border: 1px solid var(--_aider-border-dark);
 
                     &.redGlow_Y-8oZW {

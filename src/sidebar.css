@@ -303,7 +303,7 @@
                 border-radius: var(--radius-xs);
                 background: linear-gradient(to bottom,
                         color-mix(in oklab, var(--background-base-lower), white 5%),
-                        var(--background-base-lower) calc(var(--custom-channel-header-height) / 2)) !important;
+                        var(--background-base-lower) 24px) !important;
                 border: 1px solid color-mix(in srgb,
                         var(--background-base-lowest),
                         transparent);
@@ -350,7 +350,7 @@
                             color-mix(in oklab,
                                 var(--background-base-lower),
                                 black 3.5%),
-                            var(--background-base-lower) calc(var(--custom-channel-header-height) / 2)) !important;
+                            var(--background-base-lower) 24px) !important;
                     border: 1px solid var(--_aider-border-dark);
 
                     &.redGlow_Y-8oZW {
