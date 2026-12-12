@@ -512,6 +512,10 @@
     padding-right: var(--space-md);
 }
 
+.toolbar_ybUK7Z [class*="search_"] {
+    margin-left: var(--space-sm, 8px) !important;
+}
+
 .toolbar_ybUK7Z .iconWrapper_ybUK7Z {
     background: var(--_aider-gradient-subtitle);
     border: 1px solid var(--_aider-border-dark);
