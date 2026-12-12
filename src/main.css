@@ -523,7 +523,8 @@
     }
 }
 
-.container_ybUK7Z.themed_ybUK7Z {
+.container_zrUwGA .container_ybUK7Z.themed_ybUK7Z,
+.chat_z_gUBg .container_ybUK7Z.themed_ybUK7Z {
     background: linear-gradient(to bottom,
             color-mix(in oklab, var(--background-base-lower), white 10%),
             color-mix(in oklab, var(--background-base-lower), white 4%) 120px,
