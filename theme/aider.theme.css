@@ -2,7 +2,6 @@
  * @name aider
  * @version 1.0
  */
-/* This contains the actual theme, removing will remove the theme, so dont ok thank you */
 @import url(https://cdn.jsdelivr.net/gh/nenquen/aider-fork@main/build/import.css);
 
 :root {
