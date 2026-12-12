@@ -991,13 +991,19 @@ div[role="dialog"]>.recentMentionsPopout__95796 {
 /* Active Now (friends page) --------------------- */
 [class*="nowPlayingColumn"] {
 
-    /* dis kart: scroller'in activityItem iceren dogrudan cocugu */
-    [class*="nowPlayingScroller"] > *:has([class*="activityItem_"]) {
+    /* dis kart */
+    [class*="activityContainer_"] {
         background: var(--_aider-gradient-subtitle);
         border: 1px solid var(--_aider-border-dark);
         box-shadow: var(--_aider-shadow-inset);
-        border-radius: 0px !important;
         overflow: hidden;
+    }
+
+    /* kart olabilecek her katman kare koseli olsun */
+    [class*="nowPlayingScroller"] > *:has([class*="activityItem_"]),
+    [class*="activityContainer_"],
+    [class*="activitySection_"] {
+        border-radius: 0px !important;
     }
 
     [class*="activityItem_"] {
