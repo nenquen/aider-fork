@@ -1669,6 +1669,10 @@ div[role="dialog"]>.recentMentionsPopout__95796 {
                 color: var(--text-default);
                 white-space: inherit;
             }
+
+            [role="button"] {
+                color: var(--text-default) !important;
+            }
         }
     }
 

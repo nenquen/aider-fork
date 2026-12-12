@@ -635,6 +635,10 @@
                 color: var(--text-default);
                 white-space: inherit;
             }
+
+            [role="button"] {
+                color: var(--text-default) !important;
+            }
         }
     }
 
